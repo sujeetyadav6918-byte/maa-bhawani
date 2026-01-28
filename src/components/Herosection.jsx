@@ -1,4 +1,5 @@
 // src/About.jsx
+import image from "../assets/WhatsApp Image3.jpeg";
 
 
 export default function Herosection() {
@@ -23,7 +24,7 @@ export default function Herosection() {
       >
         {/* IMAGE */}
         <img
-          src={"src/assets/WhatsApp Image3.jpeg"}
+          src={`${image}`}
           alt="Maa Bhawani Enterprises"
           style={{
             width: "100%",
