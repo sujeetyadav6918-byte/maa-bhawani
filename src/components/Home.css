@@ -1,0 +1,55 @@
+
+
+.box {
+  max-width: 480px;
+  
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  background: #e8dddd;
+  margin: 100px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+
+.product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.out {
+  color: red;
+  font-size: 12px;
+}
+
+.disabled {
+  opacity: 0.5;
+}
+
+button {
+  padding: 6px 10px;
+}
+
+.main {
+  width: 100%;
+  padding: 12px;
+  background: green;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
+
+#adminBtn {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  background: #000;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+} 
